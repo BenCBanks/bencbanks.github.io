@@ -2,6 +2,8 @@ source "https://rubygems.org"
 
 gem "jekyll", "~> 4.3"
 gem "webrick"
+# Liquid uses BigDecimal, a bundled gem on Ruby 3.4.
+gem "bigdecimal"
 
 group :jekyll_plugins do
   gem "jekyll-default-layout"
