@@ -7,7 +7,7 @@ layout: default
     <h1 id="home-title">Ben Banks<span class="heading-dot">.</span></h1>
     <div class="intro-copy">{{ content }}</div>
     <div class="hero-actions">
-      <a class="button button-primary" href="{{ '/projects/' | relative_url }}">Explore my work <span aria-hidden="true">↗</span></a>
+      <a class="button button-primary" href="{{ '/projects/' | relative_url }}">Read my writing <span aria-hidden="true">↗</span></a>
       <a class="text-link" href="{{ '/contact/' | relative_url }}">Get in touch <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -17,7 +17,7 @@ layout: default
 </section>
 
 <section class="home-section" aria-labelledby="selected-work-heading">
-  <div class="section-heading"><div><p class="eyebrow">01 / The work</p><h2 id="selected-work-heading">Selected work</h2></div><a class="text-link" href="{{ '/projects/' | relative_url }}">All projects <span aria-hidden="true">↗</span></a></div>
+  <div class="section-heading"><div><p class="eyebrow">01 / Writing</p><h2 id="selected-work-heading">Latest posts</h2></div><a class="text-link" href="{{ '/projects/' | relative_url }}">All posts <span aria-hidden="true">↗</span></a></div>
   <div class="featured-grid">
     {% for post in site.posts limit:2 %}
       {% include project-card.html post=post featured=true %}

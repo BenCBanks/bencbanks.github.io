@@ -180,7 +180,11 @@ h1, h2, h3 { line-height: 1.15; }
   .home-section { padding-top: 56px; }
   .home-section + .home-section { margin-top: 56px; }
   .section-heading h2, .beyond-section h2 { font-size: 34px; }
-  .project-rows .project-card-link { grid-template-columns: 1fr; gap: 22px; }
+  .project-card-link { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .project-card-copy { padding-top: 0; }
+  .project-image-canvas { order: 1; }
+  .project-rows .project-card-link { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .page-header:has(+ .project-rows) { padding: 36px 0 28px; }
   .project-rows .project-card { padding: 32px 0; }
   .project-rows .project-card h3 { font-size: 27px; }
   .page-header { padding-top: 64px; }

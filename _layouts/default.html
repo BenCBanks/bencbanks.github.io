@@ -26,7 +26,7 @@
     <a href="{{ '/' | relative_url }}" class="site-logo" aria-label="Ben Banks, home">Ben Banks<span class="logo-dot" aria-hidden="true">.</span></a>
     <ul class="nav-links">
       <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>About</a></li>
-      <li><a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects' or page.layout == 'post' or page.layout == 'list' %} class="active" aria-current="page"{% endif %}>Projects</a></li>
+      <li><a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects' or page.layout == 'post' or page.layout == 'list' %} class="active" aria-current="page"{% endif %}>Writing</a></li>
       <li><a href="{{ '/contact/' | relative_url }}"{% if page.url contains '/contact' %} class="active" aria-current="page"{% endif %}>Contact</a></li>
     </ul>
   </nav>

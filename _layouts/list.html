@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<header class="page-header"><p class="eyebrow">Topic</p><h1>{{ page.title }}<span class="heading-dot">.</span></h1><a class="text-link" href="{{ '/projects/' | relative_url }}">← All projects</a></header>
+<header class="page-header"><p class="eyebrow">Topic</p><h1>{{ page.title }}<span class="heading-dot">.</span></h1><a class="text-link" href="{{ '/projects/' | relative_url }}">← All posts</a></header>
 {% assign filtered = site.posts | where_exp: "post", "post.tags contains page.slug" %}
 <div class="project-rows">
   {% for post in filtered %}
